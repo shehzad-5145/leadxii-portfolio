@@ -79,7 +79,7 @@ footer{color:var(--muted);font-size:13px;padding:0 0 36px;display:flex;justify-c
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat{padding:16px 12px}.stat:first-child{padding-left:0}.stat:nth-child(3){padding-left:0;border-top:1px solid #ffffff24}.stat:nth-child(4){border-top:1px solid #ffffff24}.pillars,.cases,.clients,.services,.offer,.about,.links{grid-template-columns:1fr}.head{display:block}.head p{margin-top:8px}.row{grid-template-columns:1fr;gap:4px}.offer,.contact{padding:24px}section{padding-top:44px}.ctas .btn{flex:1 1 40%;justify-content:center;text-align:center}.ctas .btn.primary{flex-basis:100%}}
 </style>
 </head>
-<body><img src="logo.svg" width="64" alt="LeadXII logo" style="position:fixed;left:16px;top:16px;z-index:9999;border-radius:14px">
+<body><img src="logo.svg" width="64" alt="LeadXII logo" style="position:absolute;left:16px;top:16px;z-index:9999;border-radius:14px">
 <header class="hero"><div class="wrap hero-in">
 <span class="avail"><span class="dot"></span> Available for new projects</span>
 <h1>Shehzad<br>Hussain <em>Shah</em></h1>
@@ -154,7 +154,7 @@ footer{color:var(--muted);font-size:13px;padding:0 0 36px;display:flex;justify-c
 </section>
 
 <div class="offer">
-<div><h2>Check the quality first — free.</h2><p>Share your target industry, location and ideal customer profile, and I’ll send a free sample of 5–10 leads before you commit to anything.</p><a class="btn primary" href="https://wa.me/923083554265?text=Hi%20Shehzad%2C%20I%27d%20like%20a%20free%20sample%20of%205-10%20leads." target="_blank" rel="noopener">Claim my free sample</a></div>
+<div><h2>Check the quality first — free.</h2><p>Share your target industry, location and ideal customer profile, and I’ll send a free sample of 15 leads before you commit to anything.</p><a class="btn primary" href="https://wa.me/923083554265?text=Hi%20Shehzad%2C%20I%27d%20like%20a%20free%20sample%20of%205-10%20leads." target="_blank" rel="noopener">Claim my free sample</a></div>
 <div class="steps"><div class="step">Tell me who you sell to</div><div class="step">Get 5–10 sample leads, free</div><div class="step">Approve the quality, then we scale the list</div></div>
 </div>
 
@@ -187,7 +187,7 @@ footer{color:var(--muted);font-size:13px;padding:0 0 36px;display:flex;justify-c
 var tools=["LinkedIn Sales Navigator","Apollo","ZoomInfo","Lusha","ContactOut","LeadIQ","RocketReach","Crunchbase","Kendo","HubSpot","Pipedrive","Mailshake","Reply.io","GTM"];
 document.getElementById('tools').innerHTML=tools.map(function(t){return '<span class="tool">'+t+'</span>'}).join('');
 var search=document.getElementById('client-search'),cards=Array.prototype.slice.call(document.querySelectorAll('.client')),count=document.getElementById('client-count'),empty=document.getElementById('client-empty');
-search.addEventListener('input',function(){
+search&&search.addEventListener('input',function(){
   var q=search.value.trim().toLowerCase(),shown=0;
   cards.forEach(function(card){
     var match=!q||card.textContent.toLowerCase().indexOf(q)>-1;
